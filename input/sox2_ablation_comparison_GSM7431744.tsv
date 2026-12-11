@@ -1,0 +1,5 @@
+direction	base	cons	ca	ca_hm	ca_hm_tf_no_oct4_nanog	full_cobinding	oct4_nanog_delta	ca_auroc	ca_hm_auroc	ca_hm_tf_auroc	full_auroc
+Human within	0.1341	0.1636	0.4701	0.5482	0.5415	0.6135	0.072	0.9796	0.9917	0.9922	0.9954
+Human to mouse	0.1283	0.1657	0.34	0.3338	0.2959	0.4706	0.1747	0.9571	0.9641	0.9592	0.9831
+Mouse within	0.2032	0.252	0.4695	0.5339	0.5445	0.6019	0.0574	0.9772	0.9858	0.9857	0.9906
+Mouse to human	0.0876	0.1184	0.3669	0.3707	0.3992	0.4762	0.077	0.9701	0.9622	0.9627	0.9841

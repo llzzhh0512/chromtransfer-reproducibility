@@ -1,0 +1,145 @@
+feature,cluster,display_name,size,min_spearman,leaf,class,color,singleton
+PPI_AvgCombinedScore,57,Averaged TF-TF interaction score,2,0.8739535973516124,84,C12,#196F3D,False
+Raw Score,51,BLOSUM62,1,,77,,#222222,True
+COB_coreset_Region_ov_Peak_Ratio,37,COB coreset Region ov Peak Ratio,1,,61,,#222222,True
+COV_coreset_Region_ov_Peak_Ratio,38,COV coreset Region ov Peak Ratio,1,,62,,#222222,True
+COV_extendset_Region_ov_Peak_Ratio,43,COV extendset Region ov Peak Ratio,1,,69,,#222222,True
+DNA-binding Domain Aligned Count,26,DBD Identitive AAs Aligned Count,1,,49,,#222222,True
+DNA-binding Domain Aligned Ratio,41,DBD Identitive AAs Aligned Ratio,1,,67,,#222222,True
+DeepCoil_single,73,DeepCoil Score of Coiled-coil Domains,1,,106,,#222222,True
+DNA_Region_ov_Peak_Ratio,24,DNA Repeats ov Peak Ratio,2,0.9115305614452184,45,C7,#E69F00,False
+ESpritz-DisProt_single,30,ESpritz-DisProt Score of IDR,2,0.9893190714723178,51,C8,#117A65,False
+ESpritz-DisProt_rnk,30,ESpritz-DisProt Score of IDR (Rank),2,0.9893190714723178,52,C8,#117A65,False
+Charged residue_FCR,31,Fraction of Charged Residues,2,0.9994907116205896,55,C9,#C0392B,False
+Hydropathy_rnk,59,"Hydropathy (localCIDER, Rank)",2,0.9981271586171973,88,C13,#6C3483,False
+Hydropathy_single,59,"Hydropathy (localCIDER, Score)",2,0.9981271586171973,89,C13,#6C3483,False
+Percentage Identity,39,Identitive AAs Aligned Percentage,3,0.8338044457764775,65,C11,#B9770E,False
+group_Charged_idr,32,IDR Charged AA Ratio,2,0.8729390036978086,57,C10,#1A5276,False
+group_fraction_K_ssup,8,IDR D Ratio,1,,0,,#222222,True
+group_fraction_R_ssup,11,IDR E Ratio,1,,30,,#222222,True
+group_fraction_H_ssup,28,IDR H Ratio,1,,48,,#222222,True
+IDR Aligned Count,68,IDR Identitive AAs Aligned Count,2,0.8296031526352412,100,C18,#922B21,False
+IDR Aligned Ratio,40,IDR Identitive AAs Aligned Ratio,1,,63,,#222222,True
+group_fraction_D_ssup,53,IDR K Ratio,1,,79,,#222222,True
+group_Phosphosites_idr,60,IDR Phosphosites AA Ratio,1,,87,,#222222,True
+group_fraction_E_ssup,47,IDR R Ratio,1,,73,,#222222,True
+idr_percentage_20,65,IDR Ratio,1,,95,,#222222,True
+Ka/Ks,61,Ka/Ks,1,,86,,#222222,True
+idr_length_20,68,Length of IDR.,2,0.8296031526352412,101,C18,#922B21,False
+LINE_Region_ov_Peak_Ratio,25,LINE Repeats ov Peak Ratio,1,,44,,#222222,True
+LTR_Region_ov_Peak_Ratio,81,LTR Repeats ov Peak Ratio,1,,121,,#222222,True
+Motif_Length,33,Motif Length,1,,54,,#222222,True
+Motif_ov_Peak_Ratio,27,Motif ov Peak Ratio,1,,50,,#222222,True
+Normalized Score,39,Normalized BLOSUM62,3,0.8338044457764775,64,C11,#B9770E,False
+PPI_NumInteraction700,57,Number of TF-TF interactions,2,0.8739535973516124,85,C12,#196F3D,False
+Peak_Number,2,Peak Number,9,0.81916318796552,13,C2,#0072B2,False
+COB_coreset_Peak_ov_Region_Ratio,5,Peak ov COB coreset Region Ratio,5,0.8494330800666219,20,C4,#CC79A7,False
+COV_coreset_Peak_ov_Region_Ratio,1,Peak ov COV coreset Region Ratio,5,0.8250170473099171,2,C1,#D55E00,False
+COV_extendset_Peak_ov_Region_Ratio,1,Peak ov COV extendset Region Ratio,5,0.8250170473099171,3,C1,#D55E00,False
+DNA_Peak_ov_Region_Ratio,2,Peak ov DNA Repeats Ratio,9,0.81916318796552,11,C2,#0072B2,False
+LINE_Peak_ov_Region_Ratio,2,Peak ov LINE Repeats Ratio,9,0.81916318796552,14,C2,#0072B2,False
+LTR_Peak_ov_Region_Ratio,2,Peak ov LTR Repeats Ratio,9,0.81916318796552,15,C2,#0072B2,False
+Peak_ov_Motif_Ratio,7,Peak ov Motif Ratio,1,,25,,#222222,True
+RC_Peak_ov_Region_Ratio,16,Peak ov RC Repeats Ratio,1,,35,,#222222,True
+RNA_Peak_ov_Region_Ratio,80,Peak ov RNA Repeats Ratio,2,0.8000705345043728,122,C23,#7B241C,False
+rRNA_Peak_ov_Region_Ratio,71,Peak ov rRNA Repeats Ratio,1,,107,,#222222,True
+Satellite_Peak_ov_Region_Ratio,15,Peak ov Satellite Repeats Ratio,1,,32,,#222222,True
+scRNA_Peak_ov_Region_Ratio,3,Peak ov scRNA Repeats Ratio,1,,1,,#222222,True
+SINE_Peak_ov_Region_Ratio,2,Peak ov SINE Repeats Ratio,9,0.81916318796552,9,C2,#0072B2,False
+snRNA_Peak_ov_Region_Ratio,76,Peak ov snRNA Repeats Ratio,1,,111,,#222222,True
+srpRNA_Peak_ov_Region_Ratio,9,Peak ov srpRNA Repeats Ratio,1,,28,,#222222,True
+tRNA_Peak_ov_Region_Ratio,77,Peak ov tRNA Repeats Ratio,1,,112,,#222222,True
+Unknown_Peak_ov_Region_Ratio,2,Peak ov Unknown Repeats Ratio,9,0.81916318796552,7,C2,#0072B2,False
+wiConservedRegion_wiPromoter_wiRepeats_wiMotif,5,"Peak wiConservedRegion wiPromoter
+wiRepeats wiMotif Number",5,0.8494330800666219,23,C4,#CC79A7,False
+wiConservedRegion_wiPromoter_wiRepeats_woMotif,78,"Peak wiConservedRegion wiPromoter
+wiRepeats woMotif Number",4,0.8651896968966393,115,C21,#4A235A,False
+wiConservedRegion_wiPromoter_woRepeats_wiMotif,5,"Peak wiConservedRegion wiPromoter
+woRepeats wiMotif Number",5,0.8494330800666219,21,C4,#CC79A7,False
+wiConservedRegion_wiPromoter_woRepeats_woMotif,78,"Peak wiConservedRegion wiPromoter
+woRepeats woMotif Number",4,0.8651896968966393,113,C21,#4A235A,False
+wiConservedRegion_woPromoter_wiRepeats_wiMotif,4,"Peak wiConservedRegion woPromoter
+wiRepeats wiMotif Number",4,0.8983910202096507,16,C3,#009E73,False
+wiConservedRegion_woPromoter_wiRepeats_woMotif,79,"Peak wiConservedRegion woPromoter
+wiRepeats woMotif Number",4,0.8650685663028485,118,C22,#145A32,False
+wiConservedRegion_woPromoter_woRepeats_wiMotif,4,"Peak wiConservedRegion woPromoter
+woRepeats wiMotif Number",4,0.8983910202096507,17,C3,#009E73,False
+wiConservedRegion_woPromoter_woRepeats_woMotif,79,"Peak wiConservedRegion woPromoter
+woRepeats woMotif Number",4,0.8650685663028485,119,C22,#145A32,False
+woConservedRegion_wiPromoter_wiRepeats_wiMotif,5,"Peak woConservedRegion wiPromoter
+wiRepeats wiMotif Number",5,0.8494330800666219,24,C4,#CC79A7,False
+woConservedRegion_wiPromoter_wiRepeats_woMotif,78,"Peak woConservedRegion wiPromoter
+wiRepeats woMotif Number",4,0.8651896968966393,116,C21,#4A235A,False
+woConservedRegion_wiPromoter_woRepeats_wiMotif,5,"Peak woConservedRegion wiPromoter
+woRepeats wiMotif Number",5,0.8494330800666219,22,C4,#CC79A7,False
+woConservedRegion_wiPromoter_woRepeats_woMotif,78,"Peak woConservedRegion wiPromoter
+woRepeats woMotif Number",4,0.8651896968966393,114,C21,#4A235A,False
+woConservedRegion_woPromoter_wiRepeats_wiMotif,4,"Peak woConservedRegion woPromoter
+wiRepeats wiMotif Number",4,0.8983910202096507,18,C3,#009E73,False
+woConservedRegion_woPromoter_wiRepeats_woMotif,79,"Peak woConservedRegion woPromoter
+wiRepeats woMotif Number",4,0.8650685663028485,117,C22,#145A32,False
+woConservedRegion_woPromoter_woRepeats_wiMotif,4,"Peak woConservedRegion woPromoter
+woRepeats wiMotif Number",4,0.8983910202096507,19,C3,#009E73,False
+woConservedRegion_woPromoter_woRepeats_woMotif,79,"Peak woConservedRegion woPromoter
+woRepeats woMotif Number",4,0.8650685663028485,120,C22,#145A32,False
+Domain Aligned Count,52,Pfam Identitive AAs Aligned Count,1,,78,,#222222,True
+Domain Aligned Ratio,42,Pfam Identitive AAs Aligned Ratio,1,,68,,#222222,True
+catGRANULE_rnk,69,Phase-separation probability (catGRANULE Rank),2,0.9996987225573528,102,C19,#1B4F72,False
+catGRANULE_single,69,Phase-separation probability (catGRANULE Score),2,0.9996987225573528,103,C19,#1B4F72,False
+MolPhase_score,66,Phase-separation probability (MolPhase Score),1,,94,,#222222,True
+PhaSePred_PdPS-8fea_rnk,70,"Phase-separation probability
+(PhaSePred PdPS-8fea Rank)",2,0.9914439824105298,104,C20,#A04000,False
+PhaSePred_PdPS-8fea,70,"Phase-separation probability
+(PhaSePred PdPS-8fea Score)",2,0.9914439824105298,105,C20,#A04000,False
+PhaSePred_SaPS-8fea_rnk,67,"Phase-separation probability
+(PhaSePred SaPS-8fea Rank)",2,0.9975211075941366,98,C17,#0E6655,False
+PhaSePred_SaPS-8fea,67,"Phase-separation probability
+(PhaSePred SaPS-8fea Score)",2,0.9975211075941366,99,C17,#0E6655,False
+PScore_rnk,63,Phase-separation probability (PScore Rank),2,0.9997267202060284,92,C15,#1F618D,False
+PScore_single,63,Phase-separation probability (PScore Score),2,0.9997267202060284,93,C15,#1F618D,False
+Score,49,Phase-separation probability (PSPire Score),1,,75,,#222222,True
+Score(ignore_IDR),50,"Phase-separation probability (PSPire Score, ignore IDR)",1,,76,,#222222,True
+PhastCons,44,PhastCons4way,1,,70,,#222222,True
+PLAAC_NLLR,62,PLAAC NLLR Score of Prion-Like Domain,2,0.9999684712203768,90,C14,#B03A2E,False
+PLAAC_rnk,62,PLAAC NLLR Score of Prion-Like Domain (Rank),2,0.9999684712203768,91,C14,#B03A2E,False
+Charged residue_rnk,31,Rank of Charged Residue Fraction,2,0.9994907116205896,56,C9,#C0392B,False
+RC_Region_ov_Peak_Ratio,17,RC Repeats ov Peak Ratio,1,,36,,#222222,True
+RNA_Region_ov_Peak_Ratio,80,RNA Repeats ov Peak Ratio,2,0.8000705345043728,123,C23,#7B241C,False
+rRNA_Region_ov_Peak_Ratio,74,rRNA Repeats ov Peak Ratio,1,,109,,#222222,True
+Satellite_Region_ov_Peak_Ratio,75,Satellite Repeats ov Peak Ratio,1,,110,,#222222,True
+scRNA_Region_ov_Peak_Ratio,72,scRNA Repeats ov Peak Ratio,1,,108,,#222222,True
+SEG_single,64,SEG Score of Low-complexity Regions,2,0.9967974161105834,96,C16,#7D6608,False
+SEG_rnk,64,SEG Score of Low-complexity Regions (Rank),2,0.9967974161105834,97,C16,#7D6608,False
+Percentage Similarity,39,Similar AAs Aligned Percentage,3,0.8338044457764775,66,C11,#B9770E,False
+SINE_Region_ov_Peak_Ratio,23,SINE Repeats ov Peak Ratio,2,0.8341986615189821,42,C6,#5B2C6F,False
+snRNA_Region_ov_Peak_Ratio,45,snRNA Repeats ov Peak Ratio,1,,71,,#222222,True
+srpRNA_Region_ov_Peak_Ratio,10,srpRNA Repeats ov Peak Ratio,1,,29,,#222222,True
+group_Charged_ssup,12,SSUP Charged AA Ratio,1,,31,,#222222,True
+group_fraction_K_idr,34,SSUP D Ratio,1,,53,,#222222,True
+group_fraction_R_idr,55,SSUP E Ratio,1,,81,,#222222,True
+group_fraction_H_idr,58,SSUP H Ratio,1,,83,,#222222,True
+group_fraction_D_idr,56,SSUP K Ratio,1,,82,,#222222,True
+group_Phosphosites_ssup,29,SSUP Phosphosites AA Ratio,1,,47,,#222222,True
+group_fraction_E_idr,32,SSUP R Ratio,2,0.8729390036978086,58,C10,#1A5276,False
+cobindingRatio,48,TF-cobinding Frequency,1,,74,,#222222,True
+TM-align_Score,54,TM-align Score,1,,80,,#222222,True
+tRNA_Region_ov_Peak_Ratio,46,tRNA Repeats ov Peak Ratio,1,,72,,#222222,True
+Unknown_Region_ov_Peak_Ratio,18,Unknown Repeats ov Peak Ratio,1,,37,,#222222,True
+SINE-MIR_Region_ov_Peak_Ratio,24,SINE-MIR_Region_ov_Peak_Ratio,2,0.9115305614452184,46,C7,#E69F00,False
+SINE-5S-Deu-L2_Region_ov_Peak_Ratio,19,SINE-5S-Deu-L2_Region_ov_Peak_Ratio,1,,38,,#222222,True
+Retroposon_Region_ov_Peak_Ratio,13,Retroposon_Region_ov_Peak_Ratio,1,,33,,#222222,True
+SINE-tRNA-RTE_Region_ov_Peak_Ratio,20,SINE-tRNA-RTE_Region_ov_Peak_Ratio,1,,40,,#222222,True
+complexity_Region_ov_Peak_Ratio,35,complexity_Region_ov_Peak_Ratio,1,,59,,#222222,True
+repeat_Region_ov_Peak_Ratio,36,repeat_Region_ov_Peak_Ratio,1,,60,,#222222,True
+SINE-tRNA-Deu_Region_ov_Peak_Ratio,22,SINE-tRNA-Deu_Region_ov_Peak_Ratio,1,,39,,#222222,True
+SINE-Alu_Region_ov_Peak_Ratio,23,SINE-Alu_Region_ov_Peak_Ratio,2,0.8341986615189821,43,C6,#5B2C6F,False
+SINE-tRNA_Region_ov_Peak_Ratio,21,SINE-tRNA_Region_ov_Peak_Ratio,1,,41,,#222222,True
+SINE-MIR_Peak_ov_Region_Ratio,2,SINE-MIR_Peak_ov_Region_Ratio,9,0.81916318796552,12,C2,#0072B2,False
+SINE-5S-Deu-L2_Peak_ov_Region_Ratio,2,SINE-5S-Deu-L2_Peak_ov_Region_Ratio,9,0.81916318796552,8,C2,#0072B2,False
+Retroposon_Peak_ov_Region_Ratio,14,Retroposon_Peak_ov_Region_Ratio,1,,34,,#222222,True
+SINE-tRNA-RTE_Peak_ov_Region_Ratio,1,SINE-tRNA-RTE_Peak_ov_Region_Ratio,5,0.8250170473099171,5,C1,#D55E00,False
+complexity_Peak_ov_Region_Ratio,6,complexity_Peak_ov_Region_Ratio,2,0.938981943983651,26,C5,#882D17,False
+repeat_Peak_ov_Region_Ratio,6,repeat_Peak_ov_Region_Ratio,2,0.938981943983651,27,C5,#882D17,False
+SINE-tRNA-Deu_Peak_ov_Region_Ratio,1,SINE-tRNA-Deu_Peak_ov_Region_Ratio,5,0.8250170473099171,4,C1,#D55E00,False
+SINE-Alu_Peak_ov_Region_Ratio,2,SINE-Alu_Peak_ov_Region_Ratio,9,0.81916318796552,10,C2,#0072B2,False
+SINE-tRNA_Peak_ov_Region_Ratio,1,SINE-tRNA_Peak_ov_Region_Ratio,5,0.8250170473099171,6,C1,#D55E00,False

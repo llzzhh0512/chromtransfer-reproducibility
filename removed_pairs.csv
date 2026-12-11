@@ -1,0 +1,52 @@
+excel_row,factor,human_id,mouse_id,sources,reasons
+7,AR,GSM5502433,GSM1146463,ChromTransfer_pair.xlsx,明确单侧处理
+8,AR,GSM5502438,GSM1146464,ChromTransfer_pair.xlsx,明确单侧处理
+9,AR,GSM5502447,GSM1146461,ChromTransfer_pair.xlsx,明确单侧处理
+10,AR,GSM5502443,GSM1146462,ChromTransfer_pair.xlsx,明确单侧处理
+11,AR,GSM1308229,GSM1146474,ChromTransfer_pair.xlsx,明确处理条件不同
+12,AR,GSM2929024,GSM1146485,ChromTransfer_pair.xlsx,明确单侧处理
+13,AR,GSM2929026,GSM1146484,ChromTransfer_pair.xlsx,明确单侧处理
+14,ASCL1,GSM1700641,GSM1700644,ChromTransfer_pair.xlsx; tf.txt,两侧处理信息不足; ChIP target mismatch: human NEUROD1 vs mouse Ascl1
+45,CEBPB,GSM935493,GSM1122523,ChromTransfer_pair.xlsx,明确单侧处理
+52,CEBPB,GSM2804467,GSM4836289,ChromTransfer_pair.xlsx,明确单侧处理
+53,CEBPB,GSM2804466,GSM4836288,ChromTransfer_pair.xlsx,明确单侧处理
+99,CTCF,GSM3612219,GSM4663238,ChromTransfer_pair.xlsx,明确处理条件不同
+133,CTCF,GSM5330869,GSM1446329,ChromTransfer_pair.xlsx,两侧处理信息不足
+150,CTNNB1,GSM2635679,GSM1065517,ChromTransfer_pair.xlsx,明确处理条件不同
+165,EP300,GSM1669027,GSM1611789,ChromTransfer_pair.xlsx,明确处理条件不同
+177,ESR1,GSM811215,GSM1123977,ChromTransfer_pair.xlsx,明确单侧处理
+215,HDAC1,GSM1488755,GSM4910753,ChromTransfer_pair.xlsx,明确单侧处理
+255,MYCN,GSM2113538,GSM2686159,ChromTransfer_pair.xlsx,明确单侧处理
+266,NFE2,GSM3581473,GSM6805033,tf.txt,ChIP target mismatch: human putative MAFK/p18 vs mouse Nfe2/p45
+268,NFE2,GSM935414,GSM2086723,ChromTransfer_pair.xlsx; tf.txt,双方基线条件; ChIP target mismatch: human NFE2/p45 vs mouse Mafk/p18
+275,NR1H4,GSM1377535,GSM2342063,ChromTransfer_pair.xlsx,明确单侧处理
+286,POLR3A,GSM501714,GSM726991,tf.txt,ChIP target mismatch: human RNA polymerase III vs mouse RNA polymerase II
+287,POU2AF1,GSM5570038,GSM4217939,ChromTransfer_pair.xlsx,明确单侧处理
+288,POU2F2,GSM5570037,GSM4217938,ChromTransfer_pair.xlsx,明确单侧处理
+320,RARA,GSM4950405,GSM1370736,ChromTransfer_pair.xlsx,同药不同剂量/时长
+328,RNF2,GSM850474,GSM4029211,ChromTransfer_pair.xlsx,单侧处理，另一侧未披露
+355,SMC1A,GSM4030542,GSM2492064,ChromTransfer_pair.xlsx; tf.txt,一侧基线，另一侧未披露; ChIP target mismatch: human RAD21 vs mouse Smc1a
+367,SPI1,GSM1681423,GSM7903423,ChromTransfer_pair.xlsx,明确单侧处理
+382,SRC,GSM2427948,GSM1323753,ChromTransfer_pair.xlsx; tf.txt,一侧基线，另一侧未披露; ChIP target mismatch: human AR vs mouse Ncoa2/SRC-2
+394,STAT5B,GSM1577750,GSM2734689,ChromTransfer_pair.xlsx,明确单侧处理
+395,STAT5B,GSM1577745,GSM904761,ChromTransfer_pair.xlsx,明确单侧处理
+399,TAF3,ERC000011,GSM1390707,ChromTransfer_pair.xlsx,两侧处理信息不足
+443,ATAC-seq,GSM2083769,GSM2867758,ChromTransfer_pair_ca_hm.xlsx,高风险疑似不匹配
+444,ATAC-seq,GSM2083767,GSM2867756,ChromTransfer_pair_ca_hm.xlsx,高风险疑似不匹配
+445,ATAC-seq,GSM2083847,GSM2867757,ChromTransfer_pair_ca_hm.xlsx,高风险疑似不匹配
+446,ATAC-seq,GSM2083833,GSM2845673,ChromTransfer_pair_ca_hm.xlsx,高风险疑似不匹配
+447,ATAC-seq,GSM2083774,GSM2867755,ChromTransfer_pair_ca_hm.xlsx,高风险疑似不匹配
+448,ATAC-seq,GSM2083757,GSM2867754,ChromTransfer_pair_ca_hm.xlsx,高风险疑似不匹配
+449,ATAC-seq,GSM2359978,GSM2845671,ChromTransfer_pair_ca_hm.xlsx,高风险疑似不匹配
+450,ATAC-seq,GSM2083760,GSM2845672,ChromTransfer_pair_ca_hm.xlsx,高风险疑似不匹配
+451,ATAC-seq,GSM2322575,GSM2845670,ChromTransfer_pair_ca_hm.xlsx,高风险疑似不匹配
+452,ATAC-seq,GSM2359979,GSM2867759,ChromTransfer_pair_ca_hm.xlsx,高风险疑似不匹配
+453,ATAC-seq,GSM2322574,GSM2080021,ChromTransfer_pair_ca_hm.xlsx,高风险疑似不匹配
+454,ATAC-seq,GSM2083777,GSM2080020,ChromTransfer_pair_ca_hm.xlsx,高风险疑似不匹配
+455,ATAC-seq,GSM2083781,GSM2080022,ChromTransfer_pair_ca_hm.xlsx,高风险疑似不匹配
+456,ATAC-seq,GSM2083776,GSM2344444,ChromTransfer_pair_ca_hm.xlsx,高风险疑似不匹配
+494,DNase-seq,GSM817215,ENCSR172RHR_1,ChromTransfer_pair_ca_hm.xlsx,高风险疑似不匹配
+512,DNase-seq,GSM701492,GSM1064516,ChromTransfer_pair_ca_hm.xlsx,高风险疑似不匹配
+546,H3K27ac,GSM2695649,GSM2845609,ChromTransfer_pair_ca_hm.xlsx,高风险疑似不匹配
+565,H3K4me1,GSM669954,GSM594581,ChromTransfer_pair_ca_hm.xlsx,高风险疑似不匹配
+621,H4K20me3,GSM733687,GSM656527,ChromTransfer_pair_ca_hm.xlsx,高风险疑似不匹配

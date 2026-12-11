@@ -1,0 +1,125 @@
+original_name,full_name
+PPI_AvgCombinedScore,Averaged TF-TF interaction score
+Raw Score,BLOSUM62
+COB_coreset_Region_ov_Peak_Ratio,COB coreset Region ov Peak Ratio
+COV_coreset_Region_ov_Peak_Ratio,COV coreset Region ov Peak Ratio
+COV_extendset_Region_ov_Peak_Ratio,COV extendset Region ov Peak Ratio
+DNA-binding Domain Aligned Count,DBD Identitive AAs Aligned Count 
+DNA-binding Domain Aligned Ratio,DBD Identitive AAs Aligned Ratio 
+DeepCoil_single,DeepCoil Score of Coiled-coil Domains
+DNA_Region_ov_Peak_Ratio,DNA Repeats ov Peak Ratio
+ESpritz-DisProt_single,ESpritz-DisProt Score of IDR
+ESpritz-DisProt_rnk,ESpritz-DisProt Score of IDR (Rank)
+Charged residue_FCR,Fraction of Charged Residues
+Hydropathy_rnk,"Hydropathy (localCIDER, Rank)"
+Hydropathy_single,"Hydropathy (localCIDER, Score)"
+Percentage Identity,Identitive AAs Aligned Percentage 
+group_Charged_idr,IDR Charged AA Ratio
+group_fraction_K_ssup,IDR D Ratio
+group_fraction_R_ssup,IDR E Ratio
+group_fraction_H_ssup,IDR H Ratio
+IDR Aligned Count,IDR Identitive AAs Aligned Count 
+IDR Aligned Ratio,IDR Identitive AAs Aligned Ratio 
+group_fraction_D_ssup,IDR K Ratio
+group_Phosphosites_idr,IDR Phosphosites AA Ratio
+group_fraction_E_ssup,IDR R Ratio
+idr_percentage_20,IDR Ratio
+Ka/Ks,Ka/Ks
+idr_length_20,Length of IDR.
+LINE_Region_ov_Peak_Ratio,LINE Repeats ov Peak Ratio
+LTR_Region_ov_Peak_Ratio,LTR Repeats ov Peak Ratio
+Motif_Length,Motif Length
+Motif_ov_Peak_Ratio,Motif ov Peak Ratio
+Normalized Score,Normalized BLOSUM62
+PPI_NumInteraction700,Number of TF-TF interactions
+Peak_Number,Peak Number
+COB_coreset_Peak_ov_Region_Ratio,Peak ov COB coreset Region Ratio
+COV_coreset_Peak_ov_Region_Ratio,Peak ov COV coreset Region Ratio
+COV_extendset_Peak_ov_Region_Ratio,Peak ov COV extendset Region Ratio
+DNA_Peak_ov_Region_Ratio,Peak ov DNA Repeats Ratio
+LINE_Peak_ov_Region_Ratio,Peak ov LINE Repeats Ratio
+LTR_Peak_ov_Region_Ratio,Peak ov LTR Repeats Ratio
+Peak_ov_Motif_Ratio,Peak ov Motif Ratio
+RC_Peak_ov_Region_Ratio,Peak ov RC Repeats Ratio
+RNA_Peak_ov_Region_Ratio,Peak ov RNA Repeats Ratio
+rRNA_Peak_ov_Region_Ratio,Peak ov rRNA Repeats Ratio
+Satellite_Peak_ov_Region_Ratio,Peak ov Satellite Repeats Ratio
+scRNA_Peak_ov_Region_Ratio,Peak ov scRNA Repeats Ratio
+SINE_Peak_ov_Region_Ratio,Peak ov SINE Repeats Ratio
+snRNA_Peak_ov_Region_Ratio,Peak ov snRNA Repeats Ratio
+srpRNA_Peak_ov_Region_Ratio,Peak ov srpRNA Repeats Ratio
+tRNA_Peak_ov_Region_Ratio,Peak ov tRNA Repeats Ratio
+Unknown_Peak_ov_Region_Ratio,Peak ov Unknown Repeats Ratio
+wiConservedRegion_wiPromoter_wiRepeats_wiMotif,Peak wiConservedRegion wiPromoter wiRepeats wiMotif Number
+wiConservedRegion_wiPromoter_wiRepeats_woMotif,Peak wiConservedRegion wiPromoter wiRepeats woMotif Number
+wiConservedRegion_wiPromoter_woRepeats_wiMotif,Peak wiConservedRegion wiPromoter woRepeats wiMotif Number
+wiConservedRegion_wiPromoter_woRepeats_woMotif,Peak wiConservedRegion wiPromoter woRepeats woMotif Number
+wiConservedRegion_woPromoter_wiRepeats_wiMotif,Peak wiConservedRegion woPromoter wiRepeats wiMotif Number
+wiConservedRegion_woPromoter_wiRepeats_woMotif,Peak wiConservedRegion woPromoter wiRepeats woMotif Number
+wiConservedRegion_woPromoter_woRepeats_wiMotif,Peak wiConservedRegion woPromoter woRepeats wiMotif Number
+wiConservedRegion_woPromoter_woRepeats_woMotif,Peak wiConservedRegion woPromoter woRepeats woMotif Number
+woConservedRegion_wiPromoter_wiRepeats_wiMotif,Peak woConservedRegion wiPromoter wiRepeats wiMotif Number
+woConservedRegion_wiPromoter_wiRepeats_woMotif,Peak woConservedRegion wiPromoter wiRepeats woMotif Number
+woConservedRegion_wiPromoter_woRepeats_wiMotif,Peak woConservedRegion wiPromoter woRepeats wiMotif Number
+woConservedRegion_wiPromoter_woRepeats_woMotif,Peak woConservedRegion wiPromoter woRepeats woMotif Number
+woConservedRegion_woPromoter_wiRepeats_wiMotif,Peak woConservedRegion woPromoter wiRepeats wiMotif Number
+woConservedRegion_woPromoter_wiRepeats_woMotif,Peak woConservedRegion woPromoter wiRepeats woMotif Number
+woConservedRegion_woPromoter_woRepeats_wiMotif,Peak woConservedRegion woPromoter woRepeats wiMotif Number
+woConservedRegion_woPromoter_woRepeats_woMotif,Peak woConservedRegion woPromoter woRepeats woMotif Number
+Domain Aligned Count,Pfam Identitive AAs Aligned Count 
+Domain Aligned Ratio,Pfam Identitive AAs Aligned Ratio 
+catGRANULE_rnk,Phase-separation probability (catGRANULE Rank)
+catGRANULE_single,Phase-separation probability (catGRANULE Score)
+MolPhase_score,Phase-separation probability (MolPhase Score)
+PhaSePred_PdPS-8fea_rnk,Phase-separation probability (PhaSePred PdPS-8fea Rank)
+PhaSePred_PdPS-8fea,Phase-separation probability (PhaSePred PdPS-8fea Score)
+PhaSePred_SaPS-8fea_rnk,Phase-separation probability (PhaSePred SaPS-8fea Rank)
+PhaSePred_SaPS-8fea,Phase-separation probability (PhaSePred SaPS-8fea Score)
+PScore_rnk,Phase-separation probability (PScore Rank)
+PScore_single,Phase-separation probability (PScore Score)
+Score,Phase-separation probability (PSPire Score)
+Score(ignore_IDR),"Phase-separation probability (PSPire Score, ignore IDR)"
+PhastCons,PhastCons4way
+PLAAC_NLLR,PLAAC NLLR Score of Prion-Like Domain
+PLAAC_rnk,PLAAC NLLR Score of Prion-Like Domain (Rank)
+Charged residue_rnk,Rank of Charged Residue Fraction
+RC_Region_ov_Peak_Ratio,RC Repeats ov Peak Ratio
+RNA_Region_ov_Peak_Ratio,RNA Repeats ov Peak Ratio
+rRNA_Region_ov_Peak_Ratio,rRNA Repeats ov Peak Ratio
+Satellite_Region_ov_Peak_Ratio,Satellite Repeats ov Peak Ratio
+scRNA_Region_ov_Peak_Ratio,scRNA Repeats ov Peak Ratio
+SEG_single,SEG Score of Low-complexity Regions
+SEG_rnk,SEG Score of Low-complexity Regions (Rank)
+Percentage Similarity,Similar AAs Aligned Percentage 
+SINE_Region_ov_Peak_Ratio,SINE Repeats ov Peak Ratio
+snRNA_Region_ov_Peak_Ratio,snRNA Repeats ov Peak Ratio
+srpRNA_Region_ov_Peak_Ratio,srpRNA Repeats ov Peak Ratio
+group_Charged_ssup,SSUP Charged AA Ratio
+group_fraction_K_idr,SSUP D Ratio
+group_fraction_R_idr,SSUP E Ratio
+group_fraction_H_idr,SSUP H Ratio
+group_fraction_D_idr,SSUP K Ratio
+group_Phosphosites_ssup,SSUP Phosphosites AA Ratio
+group_fraction_E_idr,SSUP R Ratio
+cobindingRatio,TF-cobinding Frequency
+TM-align_Score,TM-align Score
+tRNA_Region_ov_Peak_Ratio,tRNA Repeats ov Peak Ratio
+Unknown_Region_ov_Peak_Ratio,Unknown Repeats ov Peak Ratio
+SINE-MIR_Region_ov_Peak_Ratio,SINE-MIR_Region_ov_Peak_Ratio
+SINE-5S-Deu-L2_Region_ov_Peak_Ratio,SINE-5S-Deu-L2_Region_ov_Peak_Ratio
+Retroposon_Region_ov_Peak_Ratio,Retroposon_Region_ov_Peak_Ratio
+SINE-tRNA-RTE_Region_ov_Peak_Ratio,SINE-tRNA-RTE_Region_ov_Peak_Ratio
+complexity_Region_ov_Peak_Ratio,complexity_Region_ov_Peak_Ratio
+repeat_Region_ov_Peak_Ratio,repeat_Region_ov_Peak_Ratio
+SINE-tRNA-Deu_Region_ov_Peak_Ratio,SINE-tRNA-Deu_Region_ov_Peak_Ratio
+SINE-Alu_Region_ov_Peak_Ratio,SINE-Alu_Region_ov_Peak_Ratio
+SINE-tRNA_Region_ov_Peak_Ratio,SINE-tRNA_Region_ov_Peak_Ratio
+SINE-MIR_Peak_ov_Region_Ratio,SINE-MIR_Peak_ov_Region_Ratio
+SINE-5S-Deu-L2_Peak_ov_Region_Ratio,SINE-5S-Deu-L2_Peak_ov_Region_Ratio
+Retroposon_Peak_ov_Region_Ratio,Retroposon_Peak_ov_Region_Ratio
+SINE-tRNA-RTE_Peak_ov_Region_Ratio,SINE-tRNA-RTE_Peak_ov_Region_Ratio
+complexity_Peak_ov_Region_Ratio,complexity_Peak_ov_Region_Ratio
+repeat_Peak_ov_Region_Ratio,repeat_Peak_ov_Region_Ratio
+SINE-tRNA-Deu_Peak_ov_Region_Ratio,SINE-tRNA-Deu_Peak_ov_Region_Ratio
+SINE-Alu_Peak_ov_Region_Ratio,SINE-Alu_Peak_ov_Region_Ratio
+SINE-tRNA_Peak_ov_Region_Ratio,SINE-tRNA_Peak_ov_Region_Ratio
